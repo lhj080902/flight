@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flight</title>
+    <script type="module" crossorigin src="./assets/index-BrJBiM72.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-xRQ4vSf3.css">
+  </head>
+  <body>
+    <noscript>이 게임은 JavaScript가 필요합니다.</noscript>
+    <canvas id="scene"></canvas>
+    <div id="cockpit"></div>
+    <div id="gate">
+      <p>클릭해서 시작</p>
+      <small>W/S 기수 · A/D 뱅크 · Shift/Ctrl 추력 · 마우스 고개<br />H 를 누르면 전체 조작키</small>
+    </div>
+    <div id="pause" hidden>
+      <p>일시정지</p>
+      <div id="pause-settings">
+        <label for="sens">마우스 감도</label>
+        <input id="sens" type="range" step="0.05" />
+        <b id="sens-value">1.00×</b>
+      </div>
+      <small>바탕을 클릭하면 이어서 합니다<br />Esc 를 누르면 다시 여기로 돌아옵니다</small>
+    </div>
+  </body>
+</html>
